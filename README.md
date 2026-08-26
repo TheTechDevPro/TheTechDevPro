@@ -1,5 +1,7 @@
 # Thomas Hansen
 
+![Thomas Hansen project portfolio](assets/github-profile-banner.png)
+
 Full-stack web developer and product builder based in Denmark.
 
 I build practical web products and AI-assisted workflows with React, TypeScript,
